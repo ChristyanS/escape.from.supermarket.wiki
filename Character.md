@@ -1,1 +1,1 @@
-Character
+![Banana character](https://i.imgur.com/hPgbWbV.png)
