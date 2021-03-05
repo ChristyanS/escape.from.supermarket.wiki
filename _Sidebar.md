@@ -11,3 +11,4 @@
 * [Models](https://github.com/ChristyanS/escape.from.supermarket/wiki/Models)
 * [Concept Art](https://github.com/ChristyanS/escape.from.supermarket/wiki/Concept-Art)
 * [References](https://github.com/ChristyanS/escape.from.supermarket/wiki/References)
+* [Level Design](https://github.com/ChristyanS/escape.from.supermarket/wiki/Level-Design)
