@@ -1,1 +1,1 @@
-![Level design stock room](https://imgur.com/JLEk2af)
+![](<a href="https://imgur.com/JLEk2af"><img src="https://i.imgur.com/JLEk2af.png" title="source: imgur.com" /></a>)
